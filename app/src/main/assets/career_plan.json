@@ -1,0 +1,958 @@
+[
+  {
+    "day": 1,
+    "date": "2026-12-19",
+    "title": "LinkedIn headline/About/education",
+    "category": "Professional development",
+    "resources": [
+      "https://www.linkedin.com/"
+    ],
+    "criteria": "Update headline, About and education; save profile link."
+  },
+  {
+    "day": 2,
+    "date": "2026-12-20",
+    "title": "GitHub bio and pinned repos (no edits)",
+    "category": "Professional development",
+    "resources": [
+      "https://github.com/"
+    ],
+    "criteria": "Review GitHub bio and pinned repositories; record findings without changing project code."
+  },
+  {
+    "day": 3,
+    "date": "2026-12-21",
+    "title": "ATS resume and 60-second introduction",
+    "category": "Professional development",
+    "resources": [],
+    "criteria": "Save ATS-friendly resume and rehearse a 60-second introduction."
+  },
+  {
+    "day": 4,
+    "date": "2026-12-22",
+    "title": "HashMap put/get/getOrDefault; LC 1",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 5,
+    "date": "2026-12-23",
+    "title": "HashSet add/contains; LC 217",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 6,
+    "date": "2026-12-24",
+    "title": "Two pointers; LC 125",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 7,
+    "date": "2026-12-25",
+    "title": "StringBuilder append/reverse; LC 344",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 8,
+    "date": "2026-12-26",
+    "title": "Stack push/pop/peek; LC 20",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 9,
+    "date": "2026-12-27",
+    "title": "Queue offer/poll; LC 933",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 10,
+    "date": "2026-12-28",
+    "title": "SELECT WHERE ORDER BY; LC 1757",
+    "category": "SQL",
+    "resources": [
+      "https://leetcode.com/problemset/database/",
+      "https://dev.mysql.com/doc/"
+    ],
+    "criteria": "Execute named query or exercise, save SQL and verify results."
+  },
+  {
+    "day": 11,
+    "date": "2026-12-29",
+    "title": "GROUP BY HAVING COUNT; LC 596",
+    "category": "SQL",
+    "resources": [
+      "https://leetcode.com/problemset/database/",
+      "https://dev.mysql.com/doc/"
+    ],
+    "criteria": "Execute named query or exercise, save SQL and verify results."
+  },
+  {
+    "day": 12,
+    "date": "2026-12-30",
+    "title": "INNER/LEFT JOIN; LC 175",
+    "category": "SQL",
+    "resources": [
+      "https://leetcode.com/problemset/database/",
+      "https://dev.mysql.com/doc/"
+    ],
+    "criteria": "Execute named query or exercise, save SQL and verify results."
+  },
+  {
+    "day": 13,
+    "date": "2026-12-31",
+    "title": "Subqueries; LC 176",
+    "category": "SQL",
+    "resources": [
+      "https://leetcode.com/problemset/database/",
+      "https://dev.mysql.com/doc/"
+    ],
+    "criteria": "Execute named query or exercise, save SQL and verify results."
+  },
+  {
+    "day": 14,
+    "date": "2027-01-01",
+    "title": "Percentages and profit/loss",
+    "category": "Aptitude",
+    "resources": [
+      "https://www.indiabix.com/"
+    ],
+    "criteria": "Solve 10 questions (20 for mock); target 80%, record corrections."
+  },
+  {
+    "day": 15,
+    "date": "2027-01-02",
+    "title": "Ratio and weighted averages",
+    "category": "Aptitude",
+    "resources": [
+      "https://www.indiabix.com/"
+    ],
+    "criteria": "Solve 10 questions (20 for mock); target 80%, record corrections."
+  },
+  {
+    "day": 16,
+    "date": "2027-01-03",
+    "title": "Time and work",
+    "category": "Aptitude",
+    "resources": [
+      "https://www.indiabix.com/"
+    ],
+    "criteria": "Solve 10 questions (20 for mock); target 80%, record corrections."
+  },
+  {
+    "day": 17,
+    "date": "2027-01-04",
+    "title": "Speed and relative speed",
+    "category": "Aptitude",
+    "resources": [
+      "https://www.indiabix.com/"
+    ],
+    "criteria": "Solve 10 questions (20 for mock); target 80%, record corrections."
+  },
+  {
+    "day": 18,
+    "date": "2027-01-05",
+    "title": "Python functions and booleans",
+    "category": "AI / Data",
+    "resources": [
+      "https://www.kaggle.com/learn"
+    ],
+    "criteria": "Complete named Kaggle lessons and exercises; record completion and any credential awarded."
+  },
+  {
+    "day": 19,
+    "date": "2027-01-06",
+    "title": "Python lists and loops",
+    "category": "AI / Data",
+    "resources": [
+      "https://www.kaggle.com/learn"
+    ],
+    "criteria": "Complete named Kaggle lessons and exercises; record completion and any credential awarded."
+  },
+  {
+    "day": 20,
+    "date": "2027-01-07",
+    "title": "Python strings and dictionaries; finish course",
+    "category": "AI / Data",
+    "resources": [
+      "https://www.kaggle.com/learn"
+    ],
+    "criteria": "Complete named Kaggle lessons and exercises; record completion and any credential awarded."
+  },
+  {
+    "day": 21,
+    "date": "2027-01-08",
+    "title": "OOP encapsulation and constructors; BankAccount exercise",
+    "category": "CS fundamentals",
+    "resources": [
+      "https://www.geeksforgeeks.org/",
+      "https://dev.java/learn/"
+    ],
+    "criteria": "Write a worked example or runnable exercise and answer five questions aloud."
+  },
+  {
+    "day": 22,
+    "date": "2027-01-09",
+    "title": "Inheritance and interfaces; Shape exercise",
+    "category": "CS fundamentals",
+    "resources": [
+      "https://www.geeksforgeeks.org/",
+      "https://dev.java/learn/"
+    ],
+    "criteria": "Write a worked example or runnable exercise and answer five questions aloud."
+  },
+  {
+    "day": 23,
+    "date": "2027-01-10",
+    "title": "DBMS keys and normalization; student-course schema",
+    "category": "CS fundamentals",
+    "resources": [
+      "https://www.geeksforgeeks.org/",
+      "https://dev.java/learn/"
+    ],
+    "criteria": "Write a worked example or runnable exercise and answer five questions aloud."
+  },
+  {
+    "day": 24,
+    "date": "2027-01-11",
+    "title": "OS processes and threads; FCFS trace",
+    "category": "CS fundamentals",
+    "resources": [
+      "https://www.geeksforgeeks.org/",
+      "https://dev.java/learn/"
+    ],
+    "criteria": "Write a worked example or runnable exercise and answer five questions aloud."
+  },
+  {
+    "day": 25,
+    "date": "2027-01-12",
+    "title": "Fixed sliding window; LC 643",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 26,
+    "date": "2027-01-13",
+    "title": "Variable sliding window; LC 3",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 27,
+    "date": "2027-01-14",
+    "title": "Binary search; LC 704",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 28,
+    "date": "2027-01-15",
+    "title": "Prefix sums; LC 724",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 29,
+    "date": "2027-01-16",
+    "title": "Linked list reversal; LC 206",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 30,
+    "date": "2027-01-17",
+    "title": "Fast/slow pointers; LC 141",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 31,
+    "date": "2027-01-18",
+    "title": "CASE WHEN and NULL; LC 1873",
+    "category": "SQL",
+    "resources": [
+      "https://leetcode.com/problemset/database/",
+      "https://dev.mysql.com/doc/"
+    ],
+    "criteria": "Execute named query or exercise, save SQL and verify results."
+  },
+  {
+    "day": 32,
+    "date": "2027-01-19",
+    "title": "Window functions RANK; LC 178",
+    "category": "SQL",
+    "resources": [
+      "https://leetcode.com/problemset/database/",
+      "https://dev.mysql.com/doc/"
+    ],
+    "criteria": "Execute named query or exercise, save SQL and verify results."
+  },
+  {
+    "day": 33,
+    "date": "2027-01-20",
+    "title": "Permutations and combinations",
+    "category": "Aptitude",
+    "resources": [
+      "https://www.indiabix.com/"
+    ],
+    "criteria": "Solve 10 questions (20 for mock); target 80%, record corrections."
+  },
+  {
+    "day": 34,
+    "date": "2027-01-21",
+    "title": "Probability and complement",
+    "category": "Aptitude",
+    "resources": [
+      "https://www.indiabix.com/"
+    ],
+    "criteria": "Solve 10 questions (20 for mock); target 80%, record corrections."
+  },
+  {
+    "day": 35,
+    "date": "2027-01-22",
+    "title": "Pandas reading and indexing",
+    "category": "AI / Data",
+    "resources": [
+      "https://www.kaggle.com/learn"
+    ],
+    "criteria": "Complete named Kaggle lessons and exercises; record completion and any credential awarded."
+  },
+  {
+    "day": 36,
+    "date": "2027-01-23",
+    "title": "Pandas grouping and sorting",
+    "category": "AI / Data",
+    "resources": [
+      "https://www.kaggle.com/learn"
+    ],
+    "criteria": "Complete named Kaggle lessons and exercises; record completion and any credential awarded."
+  },
+  {
+    "day": 37,
+    "date": "2027-01-24",
+    "title": "Pandas missing values and combining; finish course",
+    "category": "AI / Data",
+    "resources": [
+      "https://www.kaggle.com/learn"
+    ],
+    "criteria": "Complete named Kaggle lessons and exercises; record completion and any credential awarded."
+  },
+  {
+    "day": 38,
+    "date": "2027-01-25",
+    "title": "SQL Basic preparation: SELECT, aggregates, joins",
+    "category": "Certification",
+    "resources": [
+      "https://www.hackerrank.com/skills-verification",
+      "https://www.hackerrank.com/domains"
+    ],
+    "criteria": "Preparation: solve three relevant practice questions. Assessment: attempt official test if available and record result; claim only awarded credentials."
+  },
+  {
+    "day": 39,
+    "date": "2027-01-26",
+    "title": "SQL Basic skill certification assessment",
+    "category": "Certification",
+    "resources": [
+      "https://www.hackerrank.com/skills-verification",
+      "https://www.hackerrank.com/domains"
+    ],
+    "criteria": "Preparation: solve three relevant practice questions. Assessment: attempt official test if available and record result; claim only awarded credentials."
+  },
+  {
+    "day": 40,
+    "date": "2027-01-27",
+    "title": "OS paging and FIFO/LRU trace",
+    "category": "CS fundamentals",
+    "resources": [
+      "https://www.geeksforgeeks.org/",
+      "https://dev.java/learn/"
+    ],
+    "criteria": "Write a worked example or runnable exercise and answer five questions aloud."
+  },
+  {
+    "day": 41,
+    "date": "2027-01-28",
+    "title": "Networks OSI, TCP UDP DNS HTTP",
+    "category": "CS fundamentals",
+    "resources": [
+      "https://www.geeksforgeeks.org/",
+      "https://dev.java/learn/"
+    ],
+    "criteria": "Write a worked example or runnable exercise and answer five questions aloud."
+  },
+  {
+    "day": 42,
+    "date": "2027-01-29",
+    "title": "Recursion base case; LC 509",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 43,
+    "date": "2027-01-30",
+    "title": "Sorting and merge; LC 88",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 44,
+    "date": "2027-01-31",
+    "title": "Tree DFS; LC 94",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 45,
+    "date": "2027-02-01",
+    "title": "Tree BFS; LC 102",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 46,
+    "date": "2027-02-02",
+    "title": "NumPy shape, indexing, broadcasting; array statistics",
+    "category": "AI / Data",
+    "resources": [
+      "https://scikit-learn.org/stable/",
+      "https://www.kaggle.com/learn"
+    ],
+    "criteria": "Run a notebook or explain the named concepts, save outputs and record results."
+  },
+  {
+    "day": 47,
+    "date": "2027-02-03",
+    "title": "Matplotlib histogram and scatter; Titanic dataset",
+    "category": "AI / Data",
+    "resources": [
+      "https://scikit-learn.org/stable/",
+      "https://www.kaggle.com/learn"
+    ],
+    "criteria": "Run a notebook or explain the named concepts, save outputs and record results."
+  },
+  {
+    "day": 48,
+    "date": "2027-02-04",
+    "title": "Intro ML data exploration and first model",
+    "category": "AI / Data",
+    "resources": [
+      "https://www.kaggle.com/learn"
+    ],
+    "criteria": "Complete named Kaggle lessons and exercises; record completion and any credential awarded."
+  },
+  {
+    "day": 49,
+    "date": "2027-02-05",
+    "title": "Intro ML validation, underfitting, overfitting",
+    "category": "AI / Data",
+    "resources": [
+      "https://www.kaggle.com/learn"
+    ],
+    "criteria": "Complete named Kaggle lessons and exercises; record completion and any credential awarded."
+  },
+  {
+    "day": 50,
+    "date": "2027-02-06",
+    "title": "Intro ML random forests and competition exercise; finish course",
+    "category": "AI / Data",
+    "resources": [
+      "https://www.kaggle.com/learn"
+    ],
+    "criteria": "Complete named Kaggle lessons and exercises; record completion and any credential awarded."
+  },
+  {
+    "day": 51,
+    "date": "2027-02-07",
+    "title": "ACID COMMIT ROLLBACK; account transfer exercise",
+    "category": "SQL",
+    "resources": [
+      "https://leetcode.com/problemset/database/",
+      "https://dev.mysql.com/doc/"
+    ],
+    "criteria": "Execute named query or exercise, save SQL and verify results."
+  },
+  {
+    "day": 52,
+    "date": "2027-02-08",
+    "title": "Logical reasoning: series and directions",
+    "category": "Aptitude",
+    "resources": [
+      "https://www.indiabix.com/"
+    ],
+    "criteria": "Solve 10 questions (20 for mock); target 80%, record corrections."
+  },
+  {
+    "day": 53,
+    "date": "2027-02-09",
+    "title": "Verbal ability: grammar and comprehension",
+    "category": "Aptitude",
+    "resources": [
+      "https://www.indiabix.com/"
+    ],
+    "criteria": "Solve 10 questions (20 for mock); target 80%, record corrections."
+  },
+  {
+    "day": 54,
+    "date": "2027-02-10",
+    "title": "SQL Intermediate preparation: joins and subqueries",
+    "category": "Certification",
+    "resources": [
+      "https://www.hackerrank.com/skills-verification",
+      "https://www.hackerrank.com/domains"
+    ],
+    "criteria": "Preparation: solve three relevant practice questions. Assessment: attempt official test if available and record result; claim only awarded credentials."
+  },
+  {
+    "day": 55,
+    "date": "2027-02-11",
+    "title": "SQL Intermediate skill certification assessment",
+    "category": "Certification",
+    "resources": [
+      "https://www.hackerrank.com/skills-verification",
+      "https://www.hackerrank.com/domains"
+    ],
+    "criteria": "Preparation: solve three relevant practice questions. Assessment: attempt official test if available and record result; claim only awarded credentials."
+  },
+  {
+    "day": 56,
+    "date": "2027-02-12",
+    "title": "BST search; LC 700",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 57,
+    "date": "2027-02-13",
+    "title": "PriorityQueue heap; LC 215",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 58,
+    "date": "2027-02-14",
+    "title": "Graph BFS; LC 1971",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 59,
+    "date": "2027-02-15",
+    "title": "Graph DFS; LC 200",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 60,
+    "date": "2027-02-16",
+    "title": "Iris classification; accuracy and confusion matrix",
+    "category": "AI / Data",
+    "resources": [
+      "https://scikit-learn.org/stable/",
+      "https://www.kaggle.com/learn"
+    ],
+    "criteria": "Run a notebook or explain the named concepts, save outputs and record results."
+  },
+  {
+    "day": 61,
+    "date": "2027-02-17",
+    "title": "Precision recall F1; Iris predictions",
+    "category": "AI / Data",
+    "resources": [
+      "https://scikit-learn.org/stable/",
+      "https://www.kaggle.com/learn"
+    ],
+    "criteria": "Run a notebook or explain the named concepts, save outputs and record results."
+  },
+  {
+    "day": 62,
+    "date": "2027-02-18",
+    "title": "Linear regression; MAE and RMSE",
+    "category": "AI / Data",
+    "resources": [
+      "https://scikit-learn.org/stable/",
+      "https://www.kaggle.com/learn"
+    ],
+    "criteria": "Run a notebook or explain the named concepts, save outputs and record results."
+  },
+  {
+    "day": 63,
+    "date": "2027-02-19",
+    "title": "Preprocessing; StandardScaler and OneHotEncoder",
+    "category": "AI / Data",
+    "resources": [
+      "https://scikit-learn.org/stable/",
+      "https://www.kaggle.com/learn"
+    ],
+    "criteria": "Run a notebook or explain the named concepts, save outputs and record results."
+  },
+  {
+    "day": 64,
+    "date": "2027-02-20",
+    "title": "Java exceptions try/catch/throw; invalid withdrawal",
+    "category": "CS fundamentals",
+    "resources": [
+      "https://www.geeksforgeeks.org/",
+      "https://dev.java/learn/"
+    ],
+    "criteria": "Write a worked example or runnable exercise and answer five questions aloud."
+  },
+  {
+    "day": 65,
+    "date": "2027-02-21",
+    "title": "DBMS indexes and EXPLAIN; sample query",
+    "category": "CS fundamentals",
+    "resources": [
+      "https://www.geeksforgeeks.org/",
+      "https://dev.java/learn/"
+    ],
+    "criteria": "Write a worked example or runnable exercise and answer five questions aloud."
+  },
+  {
+    "day": 66,
+    "date": "2027-02-22",
+    "title": "REST HTTP methods and status codes",
+    "category": "CS fundamentals",
+    "resources": [
+      "https://www.geeksforgeeks.org/",
+      "https://dev.java/learn/"
+    ],
+    "criteria": "Write a worked example or runnable exercise and answer five questions aloud."
+  },
+  {
+    "day": 67,
+    "date": "2027-02-23",
+    "title": "Java Basic preparation: strings, loops, OOP",
+    "category": "Certification",
+    "resources": [
+      "https://www.hackerrank.com/skills-verification",
+      "https://www.hackerrank.com/domains"
+    ],
+    "criteria": "Preparation: solve three relevant practice questions. Assessment: attempt official test if available and record result; claim only awarded credentials."
+  },
+  {
+    "day": 68,
+    "date": "2027-02-24",
+    "title": "Java Basic skill certification assessment",
+    "category": "Certification",
+    "resources": [
+      "https://www.hackerrank.com/skills-verification",
+      "https://www.hackerrank.com/domains"
+    ],
+    "criteria": "Preparation: solve three relevant practice questions. Assessment: attempt official test if available and record result; claim only awarded credentials."
+  },
+  {
+    "day": 69,
+    "date": "2027-02-25",
+    "title": "Backtracking; LC 78",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 70,
+    "date": "2027-02-26",
+    "title": "Dynamic programming; LC 70",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 71,
+    "date": "2027-02-27",
+    "title": "Greedy sorting; LC 455",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 72,
+    "date": "2027-02-28",
+    "title": "Intermediate ML missing values and categorical variables",
+    "category": "AI / Data",
+    "resources": [
+      "https://www.kaggle.com/learn"
+    ],
+    "criteria": "Complete named Kaggle lessons and exercises; record completion and any credential awarded."
+  },
+  {
+    "day": 73,
+    "date": "2027-03-01",
+    "title": "Intermediate ML pipelines and cross-validation",
+    "category": "AI / Data",
+    "resources": [
+      "https://www.kaggle.com/learn"
+    ],
+    "criteria": "Complete named Kaggle lessons and exercises; record completion and any credential awarded."
+  },
+  {
+    "day": 74,
+    "date": "2027-03-02",
+    "title": "Intermediate ML leakage and XGBoost; finish exercises",
+    "category": "AI / Data",
+    "resources": [
+      "https://www.kaggle.com/learn"
+    ],
+    "criteria": "Complete named Kaggle lessons and exercises; record completion and any credential awarded."
+  },
+  {
+    "day": 75,
+    "date": "2027-03-03",
+    "title": "Verify earned credentials and add to LinkedIn; evaluate optional Microsoft AI credential",
+    "category": "Professional development",
+    "resources": [
+      "https://www.linkedin.com/",
+      "https://learn.microsoft.com/credentials/"
+    ],
+    "criteria": "Verify awarded credentials; add only verified credentials and evaluate optional credential cost and relevance."
+  },
+  {
+    "day": 76,
+    "date": "2027-03-04",
+    "title": "Portfolio outline with existing repo links and credentials",
+    "category": "Professional development",
+    "resources": [
+      "https://github.com/"
+    ],
+    "criteria": "Save portfolio outline with existing repository links and verified credentials."
+  },
+  {
+    "day": 77,
+    "date": "2027-03-05",
+    "title": "Naukri and Unstop profiles; role preferences",
+    "category": "Professional development",
+    "resources": [
+      "https://www.naukri.com/",
+      "https://unstop.com/"
+    ],
+    "criteria": "Complete profiles and save role preferences."
+  },
+  {
+    "day": 78,
+    "date": "2027-03-06",
+    "title": "Data interpretation: tables and charts",
+    "category": "Aptitude",
+    "resources": [
+      "https://www.indiabix.com/"
+    ],
+    "criteria": "Solve 10 questions (20 for mock); target 80%, record corrections."
+  },
+  {
+    "day": 79,
+    "date": "2027-03-07",
+    "title": "Mixed aptitude mock: percentages, ratios, probability",
+    "category": "Aptitude",
+    "resources": [
+      "https://www.indiabix.com/"
+    ],
+    "criteria": "Solve 10 questions (20 for mock); target 80%, record corrections."
+  },
+  {
+    "day": 80,
+    "date": "2027-03-08",
+    "title": "Timed coding mock; LC 1 and 20",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 81,
+    "date": "2027-03-09",
+    "title": "Timed SQL mock; LC 175 and 596",
+    "category": "SQL",
+    "resources": [
+      "https://leetcode.com/problemset/database/",
+      "https://dev.mysql.com/doc/"
+    ],
+    "criteria": "Execute named query or exercise, save SQL and verify results."
+  },
+  {
+    "day": 82,
+    "date": "2027-03-10",
+    "title": "ML interview: bias variance, leakage, validation, metrics",
+    "category": "AI / Data",
+    "resources": [
+      "https://scikit-learn.org/stable/",
+      "https://www.kaggle.com/learn"
+    ],
+    "criteria": "Run a notebook or explain the named concepts, save outputs and record results."
+  },
+  {
+    "day": 83,
+    "date": "2027-03-11",
+    "title": "CS interview: DBMS, OS, networks, OOP",
+    "category": "CS fundamentals",
+    "resources": [
+      "https://www.geeksforgeeks.org/",
+      "https://dev.java/learn/"
+    ],
+    "criteria": "Write a worked example or runnable exercise and answer five questions aloud."
+  },
+  {
+    "day": 84,
+    "date": "2027-03-12",
+    "title": "HR interview: strengths, weakness, teamwork, STAR",
+    "category": "Professional development",
+    "resources": [],
+    "criteria": "Write and rehearse three STAR answers."
+  },
+  {
+    "day": 85,
+    "date": "2027-03-13",
+    "title": "Find three eligible openings and tailor resume; apply where suitable",
+    "category": "Professional development",
+    "resources": [
+      "https://www.linkedin.com/jobs/",
+      "https://www.naukri.com/"
+    ],
+    "criteria": "Record three eligible roles; tailor resume and apply where suitable."
+  },
+  {
+    "day": 86,
+    "date": "2027-03-14",
+    "title": "Review weakest certification assessment and retry if eligible",
+    "category": "Certification",
+    "resources": [
+      "https://www.hackerrank.com/skills-verification",
+      "https://www.hackerrank.com/domains"
+    ],
+    "criteria": "Preparation: solve three relevant practice questions. Assessment: attempt official test if available and record result; claim only awarded credentials."
+  },
+  {
+    "day": 87,
+    "date": "2027-03-15",
+    "title": "Final coding mock; LC 206 and 643",
+    "category": "Java / DSA",
+    "resources": [
+      "https://dev.java/learn/",
+      "https://leetcode.com/problemset/"
+    ],
+    "criteria": "Submit named LeetCode problem(s), save Java code, dry-run one example and state complexity."
+  },
+  {
+    "day": 88,
+    "date": "2027-03-16",
+    "title": "Final SQL mock; LC 176 and 178",
+    "category": "SQL",
+    "resources": [
+      "https://leetcode.com/problemset/database/",
+      "https://dev.mysql.com/doc/"
+    ],
+    "criteria": "Execute named query or exercise, save SQL and verify results."
+  },
+  {
+    "day": 89,
+    "date": "2027-03-17",
+    "title": "Final technical mock: Java, SQL, CS, HR",
+    "category": "CS fundamentals",
+    "resources": [
+      "https://www.geeksforgeeks.org/",
+      "https://dev.java/learn/"
+    ],
+    "criteria": "Write a worked example or runnable exercise and answer five questions aloud."
+  },
+  {
+    "day": 90,
+    "date": "2027-03-18",
+    "title": "Final readiness audit and next 30-day plan",
+    "category": "Professional development",
+    "resources": [],
+    "criteria": "Record readiness, weak areas and next 30-day priorities."
+  }
+]

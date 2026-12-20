@@ -1,0 +1,21 @@
+LEVEL UP 2027 — Validation report
+
+Executed successfully in the generation environment:
+- Compiled Plan.kt and a standalone Kotlin smoke test with kotlinc; ran with Java.
+- Confirmed four gym days, three cardio days, Sunday recovery, completion scoring, unique task IDs and career visibility.
+- Parsed career_plan.json; confirmed 90 sequential days from 2026-12-19 to 2027-03-18, each with a title and completion criteria.
+- Parsed all Android XML resources and manifest successfully.
+
+Not executed:
+- Android Gradle build, Android lint, Room annotation processing, full Compose compilation, JUnit via Gradle, emulator/device testing, notification delivery, data persistence and Windows setup script execution.
+
+Reason: Android SDK and Gradle are not installed in the generation environment; outbound DNS/network access failed when attempting to obtain the official Gradle wrapper. The Windows setup script generates the official wrapper using a verified Gradle distribution on the user's PC.
+
+Suggested first-device acceptance test:
+1. Open Today; check breakfast; close and reopen; confirm it remains checked.
+2. Switch date and confirm another date has independent entries.
+3. Open Career, browse all days; log minutes and evidence; save; confirm Today and Career completion update.
+4. Add a 15 kg x 10 bench set; confirm Progress shows the entry; remove the set and confirm the change.
+5. Log cardio, weight, sleep and food values; verify the displayed values and trend charts.
+6. Export JSON; open it and verify the logged entries.
+7. Enable reminders, grant permission and verify notification delivery near the scheduled times.
